@@ -1,5 +1,3 @@
-## Documentation
-
 ### Summary
 
 - Component
