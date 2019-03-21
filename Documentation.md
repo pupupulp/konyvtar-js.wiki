@@ -1,16 +1,16 @@
-### Summary
+### Table of Contents
 
-- Component
-- Store
-- Grid
-- Combobox
-- Form
-- Button
-- Render
-- Ajax
-- Url
-- Task
-- Window
+- [Component](#component)
+- [Store](#store)
+- [Grid](#grid)
+- [Combobox](#combobox)
+- [Form](#form)
+- [Button](#button)
+- [Render](#render)
+- [Ajax](#ajax)
+- [Url](#url)
+- [Task](#task)
+- [Window](#window)
 
 ### Features
 
